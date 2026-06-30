@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4k0413/chant/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 幼童傳任嘏樂安任嘏者十二就師學不再問一年通三經鄉人歌曰蔣氏翁任氏童言蔣氏之門老而方篤任家之學幼而多慧楊氏楊氏子者梁國人也九歲甚聰慧孔君平詣其父父不在乃呼兒出為設果果有楊梅指以示兒此君家果兒即答曰未聞孔雀是夫子家禽夏侯榮字幼權沛國譙人也幼聰慧七歲能屬文誦書日千言經目輒識之祖瑩范陽人十二為中書學生博士張天龍講尚書選為都講生徒悉集瑩夜讀書勞倦不覺天曉誤持同房生趙郡李孝怡曲禮卷上座置禮於前誦尚書三篇不遺一字孫士潛士潛字石龍六歲上書七歲屬文金樓子自敘曰余六歲解為詩奉敕為詩曰池萍生已合林花發稍周因而稍學為文也
+  hash: sha256:1ec788cf7a6d385d4b2056507462fd96583c5516bda2fc583650f50bfb50fec6
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR4k0413_CHANT_001-1a.1-h}
+metadata:
+  title: 幼童傳一卷
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0413.xml
+hash: sha256:fb5ff1356fc05a1c58b049026c12218e8c9529d67d6f573d9956c468391409fb

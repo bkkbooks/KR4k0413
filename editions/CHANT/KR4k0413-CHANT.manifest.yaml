@@ -1,0 +1,28 @@
+canonical_identifier: bkk:krp/KR4k0413/CHANT/v1
+canonical_location: https://kanripo.org/bkk/KR4k0413/CHANT/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 幼童傳一卷
+  identifiers:
+    krp: KR4k0413
+  tags:
+    kr-categories: KR4k
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0413.xml
+  edition:
+    short: CHANT
+assets:
+  parts:
+  - {seq: 1, filename: KR4k0413_001-CHANT.yaml, hash: 'sha256:fb5ff1356fc05a1c58b049026c12218e8c9529d67d6f573d9956c468391409fb'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR4k0413_001-CHANT.markers.yaml, hash: 'sha256:93de25470415599e8f592008181565cdc6af6195652370fe1c3011f0cd3b2377'}
+table_of_contents:
+- ref: {seq: 1, marker_id: KR4k0413_CHANT_001-1a.1-h, span: [body, 0, 251]}
+  label: 幼童傳
+  type: section
+  level: 1
+hash: sha256:be620e2301bbfd05183c6547bf8343e9a183762f2aca0cfde5d67b9cc50d77ce
