@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR4k0413/v1
 canonical_location: https://kanripo.org/bkk/KR4k0413/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 幼童傳一卷
   identifiers:
@@ -36,4 +36,4 @@ table_of_contents:
   label: 幼童傳
   type: section
   level: 1
-hash: sha256:ba881e95a004547d30ad0ae3dbc80800a04ac4e12e5e736c8f185d71f2abdf08
+hash: sha256:0344f2d15e4fc8565c255b8e8d1e68db1d1d5a332f774efbcfdc71e3f9e59749
